@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.offhandbind.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ContainerScreenAccessor", "RecipeBookScreenAccessor", "RecipeBookAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}

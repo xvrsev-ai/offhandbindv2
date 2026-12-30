@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "offhandbind",
+  "version": "1.0.0",
+  "name": "Offhand Bind",
+  "description": "Zamiana przedmiotu z druga reka, takze w GUI.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.offhandbind.OffhandBind"] },
+  "mixins": ["offhandbind.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "fabric-api": "*"
+  }
+}
